@@ -1,6 +1,6 @@
 # Mobile Game A/B Test
 
-**Status:** In progress
+
 
 ## Question
 
@@ -8,11 +8,13 @@ Should the mobile game Cookie Cats move its first gate from level 30 to level 40
 
 ## Findings
 
-_To be added when the analysis is complete._
+**Recommendation: keep the gate at level 30.**
 
-- Recommendation:
-- Effect on 7-day retention:
-- Main caveat:
+- **7-day retention fell** from 19.02% to 18.20% with the gate at level 40, a drop of 0.82 points (95% CI 0.31 to 1.33, p = 0.002). That is about 8 fewer players per 1,000.
+- **1-day retention was also lower,** 44.82% to 44.23%, but chance can't be ruled out (p = 0.074).
+- **Main caveat:** the groups split 50.4% to 49.6%, which is unusual for a true 50/50 assignment (p = 0.009).
+
+![Change in retention after moving the gate](images/retention_difference.png)
 
 ## Data
 
@@ -36,7 +38,10 @@ The Cookie Cats A/B test dataset, available on [Kaggle](https://www.kaggle.com/y
 
 ## Limitations
 
-_To be added._
+- I can't verify how players were assigned to groups, and the split was slightly uneven.
+- The data covers only the first 7 days, so longer-term effects are unknown.
+- There is no revenue data, so this measures retention only.
+- I removed one player with 49,854 rounds as unlikely to be normal play.
 
 ## How to run
 
